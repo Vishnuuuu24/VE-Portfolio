@@ -1,0 +1,45 @@
+/* Safari-specific performance optimizations */
+
+/* Enable hardware acceleration for all animations */
+@supports (-webkit-touch-callout: none) {
+  .animate-gpu {
+    -webkit-transform: translateZ(0);
+    -webkit-backface-visibility: hidden;
+    -webkit-perspective: 1000;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    perspective: 1000;
+  }
+
+  /* Fix border-radius flickering */
+  .rounded-fix {
+    -webkit-mask-image: -webkit-radial-gradient(white, black);
+    mask-image: radial-gradient(white, black);
+  }
+
+  /* Optimize scrolling performance */
+  .scroll-optimize {
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+  }
+
+  /* Fix backdrop-filter performance */
+  .backdrop-fix {
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    transform: translateZ(0);
+  }
+
+  /* Fix sticky positioning */
+  .sticky-fix {
+    position: -webkit-sticky;
+    position: sticky;
+    transform: translateZ(0);
+  }
+}
+
+/* Disable hover effects on mobile */
+@media (hover: none) and (pointer: coarse) {
+  .hover\:* {
+    display: none;
+  }
+}

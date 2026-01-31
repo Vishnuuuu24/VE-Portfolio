@@ -1,0 +1,89 @@
+/* 
+ * TheEditsClub v12 - Design System
+ * Refined luxury palette - NO AI colors
+ * Think: Rolls Royce, Tom Ford, high-end hotels
+ */
+
+:root {
+  /* === BACKGROUNDS === */
+  /* Warm blacks instead of pure black - feels more organic */
+  --bg-void: #050505;           /* Deepest black */
+  --bg-primary: #0c0c0c;        /* Main background - slightly warm */
+  --bg-elevated: #131313;       /* Cards, surfaces */
+  --bg-glass: rgba(18, 18, 18, 0.85); /* Glassmorphism */
+  
+  /* === TEXT === */
+  /* Warm ivory instead of stark white - easier on eyes, more luxurious */
+  --text-primary: #ebe8e4;      /* Main headings - warm ivory */
+  --text-secondary: #918f8c;    /* Body text - warm gray */
+  --text-muted: #5a5856;        /* Captions - brownish gray */
+  --text-dim: #3a3836;          /* Very subtle text */
+  
+  /* === ACCENTS === */
+  /* Sparse, intentional accents - NOT overused */
+  --accent-champagne: #d4c4a8;  /* Muted champagne - subtle warmth */
+  --accent-brass: #a89878;      /* Aged brass - not shiny gold */
+  --accent-wine: #4a2c3a;       /* Deep wine - subtle secondary */
+  --accent-rust: #8b5a4a;       /* Warm rust - for hover states */
+  
+  /* === BORDERS & LINES === */
+  --border-subtle: rgba(235, 232, 228, 0.06);
+  --border-visible: rgba(235, 232, 228, 0.12);
+  --border-focus: rgba(212, 196, 168, 0.3);
+  
+  /* === SHADOWS === */
+  --shadow-ambient: 0 0 80px rgba(168, 152, 120, 0.06);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-elevated: 0 8px 48px rgba(0, 0, 0, 0.5);
+  
+  /* === TYPOGRAPHY === */
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Font weights - thin for display, regular for body */
+  --weight-thin: 200;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  
+  /* === SPACING === */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+  --space-section: 120px;
+  
+  /* === SIZING === */
+  --max-width: 1400px;
+  --max-width-narrow: 900px;
+  
+  /* === MOTION === */
+  /* Smooth, intentional easing - not bouncy or flashy */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);    /* Elegant ease-out */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* Smooth in-out */
+  --ease-subtle: cubic-bezier(0.4, 0, 0.2, 1);   /* Subtle movement */
+  
+  --duration-fast: 200ms;
+  --duration-normal: 400ms;
+  --duration-slow: 600ms;
+  --duration-slower: 800ms;
+  
+  /* === EFFECTS === */
+  --blur-sm: 8px;
+  --blur-md: 20px;
+  --blur-lg: 40px;
+  
+  --grain-opacity: 0.025;
+  --glass-blur: 20px;
+}
+
+/* === RESPONSIVE ADJUSTMENTS === */
+@media (max-width: 768px) {
+  :root {
+    --space-section: 80px;
+  }
+}
